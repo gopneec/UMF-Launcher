@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UMF Launcher 1.0 — лаунчер для Minecraft Java Edition</title>
+<meta name="description" content="Скачать UMF Launcher для Windows x64. Собирайте моды с Modrinth, рисуйте скины и создавайте миры Minecraft Java Edition.">
+<meta name="theme-color" content="#191a1c">
+<link rel="icon" href="UMF.svg"><link rel="preload" as="image" href="island.png">
+<link rel="stylesheet" href="style.css"></head>
+<body id="top">
+<header><div class="wrap bar">
+<a class="logo" href="#top"><img src="UMF.svg" alt="" width="42" height="42">UMF</a>
+<nav><a href="#features">Возможности</a><a href="#install">Установка</a><a href="#faq">Вопросы</a><a href="https://github.com/gopneec/UMF-Launcher" target="_blank" rel="noopener noreferrer">Исходный код</a></nav>
+<a class="btn gray" href="https://github.com/gopneec/UMF-Launcher/releases/download/v1.0/UMF-Launcher-1.0.exe"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M10 2h4v9h4v2h-2v2h-2v2h-4v-2H8v-2H6v-2h4zM2 16h3v3h14v-3h3v6H2z"/></svg>Скачать</a>
+</div></header>
+<main>
+<section class="hero"><div class="sky"></div><div class="wrap">
+<div class="copy">
+<div class="edition"><i></i>Minecraft: Java Edition</div>
+<h1><img src="title.svg" alt="UMF Launcher"></h1>
+<p>Собирай моды, рисуй скины в 3D и создавай собственные миры в одном лаунчере.</p>
+<a class="btn green" href="https://github.com/gopneec/UMF-Launcher/releases/download/v1.0/UMF-Launcher-1.0.exe"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M2 5l8-1v7H2zm9-1.2L22 2v9H11zM2 12h8v7.5l-8-1zm9 0h11v10l-11-2.2z"/></svg>Скачать для Windows</a>
+<div class="meta">Версия 1.0 <b>·</b> Windows x64 <b>·</b> 75,8 МБ</div>
+</div></div></section>
+<section class="show wrap" id="features">
+<h2>Что внутри <span>UMF</span></h2>
+<div class="demo"><div>
+<div class="options" aria-label="Экраны лаунчера">
+<button class="btn gray" aria-pressed="false" data-page="4"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M6 3h3v2h3v2h3v2h3v2h3v2h-3v2h-3v2h-3v2H9v2H6Z"/></svg>Главная</button>
+<button class="btn gray" aria-pressed="true" data-page="0"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M2 4h5v16H2zm7 0h4v16H9zm5 1l4-1 4 15-4 1z"/></svg>Сборки</button>
+<button class="btn gray" aria-pressed="false" data-page="5"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 1h8v7H8zM3 9h18v8h-4v-5h-1v11h-3v-6h-2v6H8V12H7v5H3z"/></svg>Скины</button>
+<button class="btn gray" aria-pressed="false" data-page="11"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M2 3h6v3h5V3h9v18h-7v-4h-5v4H2zm3 5v8h2v-3h3V9H7V8zm11-2v5h3V6z"/></svg>World Creator</button>
+</div>
+<p id="info" aria-live="polite">Создавай отдельные сборки с Fabric, Forge, NeoForge или Quilt. Подбирай моды на Modrinth, добавляй шейдеры и текстурпаки, делись сборкой в формате .mrpack.</p>
+</div><button id="enlarge" aria-label="Увеличить снимок"><img id="shot" src="ui0.png" alt="Сборки" width="1160" height="780" loading="lazy"></button></div>
+<dialog><button class="btn gray" aria-label="Закрыть">×</button><img alt=""></dialog></section>
+<section class="help"><div class="wrap duo"><div id="install"><h2>Как установить</h2>
+<ol><li>Скачай UMF Launcher 1.0 <a href="https://github.com/gopneec/UMF-Launcher/releases/download/v1.0/UMF-Launcher-1.0.exe">с GitHub</a> или <a href="https://drive.google.com/file/d/1Dn9SIvK5WFFCLzVH3VqmqRw2mTEyXrL7/view?usp=drive_link" target="_blank" rel="noopener noreferrer">с Google Диска</a>. <a href="SHA256SUMS.txt">Сверить SHA-256</a></li>
+<li>Запусти файл и открой «Настройки». Войди через Microsoft или выбери офлайн-профиль.</li>
+<li>В «Сборках» нажми «+», выбери версию игры и загрузчик. Нажми «Играть», чтобы установить нужные файлы.</li></ol></div>
+<div id="faq"><h2>Вопросы и ответы</h2>
+<details><summary>Нужно ли устанавливать .NET?</summary><p>Нет, .NET уже входит в файл лаунчера. Для входа в Microsoft может понадобиться WebView2 Runtime.</p></details>
+<details><summary>Как играть без интернета?</summary><p>Заранее выбери сборку и нажми «Загрузить игру заранее» в настройках. Затем укажи никнейм и выбери офлайн-режим. Скины и плащи доступны только при входе в Microsoft.</p></details>
+<details><summary>Где хранятся мои данные?</summary><p>Настройки, палитры и проекты хранятся на компьютере в %LOCALAPPDATA%\AtanorLauncher. Для каждой сборки создаётся отдельная папка. Корневую папку игры можно изменить в настройках.</p></details>
+<details><summary>Какие карты можно создать?</summary><p>В UMF World Creator можно нарисовать карту до 4096 × 4096 блоков, разместить деревья и постройки из .litematic и экспортировать мир под выбранную версию игры.</p></details>
+</div></div></section></main>
+<footer class="wrap"><a class="logo" href="#top"><img src="UMF.svg" width="33" height="33" alt="">UMF</a><small>Независимый проект. Не связан с Mojang или Microsoft.</small><a href="https://github.com/gopneec/UMF-Launcher" target="_blank" rel="noopener noreferrer">Исходный код</a><a href="README.txt">Инструкция</a><a href="ThirdParty.txt">Лицензии</a></footer>
+<script src="app.js"></script></body></html>
