@@ -2,7 +2,7 @@
 
 **Universal Minecraft Features** — лаунчер для Minecraft Java Edition под Windows x64.
 
-[Скачать для Windows](https://github.com/gopneec/UMF-Launcher/releases/latest) · [Сайт проекта](https://umf-launcher.poeticbat32769.chatgpt.site) · [Инструкция](README.txt)
+[Скачать для Windows](https://github.com/gopneec/UMF-Launcher/releases/latest) · [Сайт проекта](https://gopneec.github.io/UMF-Launcher/) · [Инструкция](README.txt)
 
 ![Раздел сборок в UMF Launcher](ui0.png)
 
